@@ -2,6 +2,8 @@
 
 Kişisel finans yönetimi + akıllı alışveriş önerilerini birleştiren, **Gemini AI** destekli bir agentic finans asistanı platformu.
 
+[Equibles](https://equibles.com): stock market data API
+
 ## ✨ Özellikler
 
 ### 🏠 Profesyonel Landing Page
